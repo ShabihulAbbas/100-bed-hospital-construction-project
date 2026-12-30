@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="M. Shabih ul Abbas — Personal Project Management Portfolio">
+  <title>M. Shabih ul Abbas | Project Management Portfolio</title>
+  <style>
+    :root {
+      color-scheme: dark; --bg:#071426; --surface:#0d2038; --surface-2:#102945;
+      --text:#f3f7ff; --muted:#a9bad0; --line:#203d5e; --accent:#38a4ff;
+      --accent-strong:#0878e8; --shadow:0 18px 45px rgba(0,0,0,.18);
+    }
+    body.light {
+      color-scheme:light; --bg:#f3f7fd; --surface:#fff; --surface-2:#eaf2ff;
+      --text:#10213d; --muted:#526783; --line:#d5e2f4; --accent:#0878e8;
+      --accent-strong:#075fc0; --shadow:0 16px 38px rgba(30,75,130,.10);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;transition:background .25s,color .25s}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.03em}
+    .brand-mark{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(145deg,var(--accent),var(--accent-strong));color:white;font-size:21px}
+    .brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+    .nav-links{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:14px;font-weight:650}
+    .nav-links a:hover{color:var(--accent)}.nav-actions{display:flex;align-items:center;gap:10px}
+    button,.button{border:0;border-radius:999px;padding:11px 17px;font:inherit;font-size:13px;font-weight:750;cursor:pointer;transition:transform .2s,background .2s}
+    button:hover,.button:hover{transform:translateY(-1px)}.theme-toggle{color:var(--text);background:var(--surface-2);border:1px solid var(--line)}
+    .primary{display:inline-flex;align-items:center;gap:9px;color:white;background:var(--accent-strong)}
+    .hero{padding:82px 0 58px;display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:center}
+    .eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1{margin:15px 0 18px;max-width:720px;font-size:clamp(38px,6vw,66px);line-height:1.04;letter-spacing:-.055em}
+    h1 span{color:var(--accent)}.intro{max-width:610px;color:var(--muted);font-size:17px}
+    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .secondary{display:inline-flex;align-items:center;padding:11px 17px;border:1px solid var(--line);border-radius:999px;color:var(--text);font-size:13px;font-weight:750}
+    .visual{min-height:310px;padding:25px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(circle at 80% 10%,color-mix(in srgb,var(--accent) 28%,transparent),transparent 38%),var(--surface);box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between}
+    .visual-top{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.visual-title{font-size:24px;font-weight:800;letter-spacing:-.04em;max-width:280px;line-height:1.2}
+    .visual-bars{display:grid;gap:13px}.bar-label{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:6px}
+    .track{height:8px;background:var(--surface-2);border-radius:20px;overflow:hidden}.fill{height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--accent-strong),#69c5ff)}
+    section{padding:48px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+    h2{margin:5px 0 0;font-size:clamp(26px,4vw,36px);letter-spacing:-.04em}.section-note{color:var(--muted);max-width:520px;margin:0;font-size:14px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+    .card-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;color:var(--accent);background:var(--surface-2);font-size:21px}
+    .card h3{margin:17px 0 7px;font-size:18px}.card p{color:var(--muted);margin:0;font-size:14px}
+    .status{display:inline-block;margin-top:16px;padding:5px 10px;border-radius:999px;color:var(--accent);background:var(--surface-2);font-size:11px;font-weight:800}
+    .card-link{display:inline-flex;margin-top:16px;color:var(--accent);font-size:13px;font-weight:800}.card-link:hover{text-decoration:underline}
+    .project-card{display:block;transition:transform .2s,border-color .2s}.project-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}#about>article{height:fit-content}
+    .skill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}.skill{padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:13px}
+    .about-copy{color:var(--muted);font-size:14px}.contact{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .contact-info{display:grid;gap:10px;margin-top:18px}.contact-info a{color:var(--accent);font-size:14px;font-weight:650;overflow-wrap:anywhere}
+    .contact-info a:hover{text-decoration:underline}.skill-group-title{margin:18px 0 0;color:var(--text);font-size:13px;font-weight:800}
+    footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}
+    @media(max-width:780px){.nav{flex-wrap:wrap;padding:14px 0}.nav-links{order:3;width:100%;justify-content:space-between;gap:12px;font-size:12px}.hero{grid-template-columns:1fr;padding-top:55px}.cards,.two-col{grid-template-columns:1fr}.section-head,.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:420px){.wrap{width:min(100% - 28px,1120px)}.nav-links{overflow-x:auto}.nav-links a{white-space:nowrap}.hero{gap:28px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Portfolio home"><span class="brand-mark">↗</span><span>M. Shabih ul Abbas<small>Project Management Portfolio</small></span></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    <div class="nav-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme">☀️ Light mode</button></div>
+  </div></header>
+  <main><div class="wrap">
+    <section class="hero" id="home">
+      <div><div class="eyebrow">Plan · Schedule · Deliver</div><h1>Project planning with <span>purpose.</span></h1>
+        <p class="intro">Welcome to my project management portfolio. Explore project planning and scheduling work, practical project documents, and the tools used to organize and communicate project delivery.</p>
+        <div class="hero-buttons"><a class="button primary" href="#projects">Explore projects <span>→</span></a><a class="secondary" href="#about">About me</a></div>
+      </div>
+      <div class="visual" aria-label="Project planning illustration"><div class="visual-top"><span>PROJECT WORKSPACE</span><span>PORTFOLIO</span></div>
+        <div><div class="visual-title">Turning project scope into a clear plan.</div><p style="color:var(--muted);font-size:13px">A growing collection of project planning and scheduling work.</p></div>
+        <div class="visual-bars">
+          <div><div class="bar-label"><span>Scope &amp; WBS</span><span>Organize</span></div><div class="track"><div class="fill" style="width:88%"></div></div></div>
+          <div><div class="bar-label"><span>Schedule development</span><span>Plan</span></div><div class="track"><div class="fill" style="width:72%"></div></div></div>
+          <div><div class="bar-label"><span>Project communication</span><span>Deliver</span></div><div class="track"><div class="fill" style="width:64%"></div></div></div>
+        </div>
+      </div>
+    </section>
+    <section id="projects"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>My projects</h2></div><p class="section-note">Explore project case studies, planning methods and supporting deliverables. New work will be added as it is completed.</p></div>
+      <div class="cards">
+        <a class="card project-card" href="hospital-construction.html" aria-label="View 100-Bed General Hospital Construction project">
+          <div class="card-icon">🏥</div><h3>100-Bed General Hospital Construction</h3>
+          <p>A project planning and scheduling simulation covering WBS, milestones, dependencies, resources and illustrative cost estimates.</p>
+          <span class="status">Simulation completed</span><span class="card-link">View Project →</span>
+        </a>
+        <article class="card"><div class="card-icon">🏢</div><h3>Future project</h3><p>This space is reserved for another project and its supporting planning documents.</p><span class="status">To be added</span></article>
+        <article class="card"><div class="card-icon">🛣️</div><h3>Future project</h3><p>This space is reserved for another project and its supporting planning documents.</p><span class="status">To be added</span></article>
+      </div>
+    </section>
+    <section class="two-col" id="about">
+      <article class="card"><div class="eyebrow">Profile</div><h2>About me</h2><p class="about-copy">Early-career project management professional with a Master’s degree in Project Management and hands-on academic experience in project planning, scheduling, resource management, cost estimation, risk management and project controls. Skilled in Microsoft Project and Primavera P6, with practical experience developing WBS, CPM schedules, resource- and cost-loaded plans, baselines and Gantt charts. Internship experience in stakeholder coordination, operational support and structured documentation, complemented by postgraduate research on project performance and AI integration in project controls.</p></article>
+      <article class="card" id="skills"><div class="eyebrow">Capabilities</div><h2>Skills &amp; tools</h2>
+        <div class="skill-group-title">Core competencies</div><div class="skill-list">
+          <span class="skill">Project Planning &amp; Coordination</span><span class="skill">Scope Management</span><span class="skill">Scheduling &amp; Controls</span><span class="skill">Work Breakdown Structure (WBS)</span><span class="skill">Critical Path Method (CPM)</span><span class="skill">Resource Allocation &amp; Leveling</span><span class="skill">Cost Estimation &amp; Budgeting</span><span class="skill">Project Baselining</span><span class="skill">Risk Management</span><span class="skill">Project Documentation &amp; Reporting</span><span class="skill">Stakeholder Coordination</span>
+        </div>
+        <div class="skill-group-title">Technical tools</div><div class="skill-list"><span class="skill">Microsoft Project</span><span class="skill">Primavera P6</span><span class="skill">Microsoft Excel</span><span class="skill">Microsoft PowerPoint</span><span class="skill">Microsoft Word</span><span class="skill">FlowHCM</span></div>
+        <div class="skill-group-title">ProjectLibre</div><div class="skill-list"><span class="skill">Project scheduling &amp; planning portfolio work</span></div>
+      </article>
+    </section>
+    <section id="contact"><div class="card"><div class="eyebrow">Get in touch</div><h2>Let's connect.</h2><p class="about-copy">Feel free to contact me about project management opportunities and professional collaborations.</p>
+      <div class="contact-info"><a href="tel:+923165146554">☎ &nbsp;+92 316 5146554</a><a href="mailto:shabihabbas457@gmail.com">✉ &nbsp;shabihabbas457@gmail.com</a><a href="https://linkedin.com/in/m-shabih-ul-abbas" target="_blank" rel="noopener noreferrer">in &nbsp;linkedin.com/in/m-shabih-ul-abbas ↗</a></div>
+    </div></section>
+  </div></main>
+  <footer><div class="wrap">© <span id="year"></span> M. Shabih ul Abbas · Project Management Portfolio</div></footer>
+  <script>
+    const toggle=document.getElementById('themeToggle'),body=document.body;
+    toggle.addEventListener('click',()=>{const isLight=body.classList.toggle('light');toggle.textContent=isLight?'🌙 Dark mode':'☀️ Light mode';toggle.setAttribute('aria-label',isLight?'Switch to dark theme':'Switch to light theme');});
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body></html>
