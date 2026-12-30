@@ -1,23 +1,28 @@
-HOSPITAL PROJECT PORTFOLIO UPDATE
+# 100-Bed General Hospital Construction Project
 
-This package contains:
-- index.html: updated portfolio homepage. It preserves the existing sections and adds a clickable Hospital Construction project card.
-- hospital-construction.html: new project details page.
-- images/: place your own screenshots here.
-- documents/: place your final project report and native ProjectLibre file here.
+**Project Management Portfolio | M. Shabih ul Abbas**
 
-HOW TO APPLY:
-1. Keep your separate index-backup.html backup.
-2. Open the folder you currently use for Netlify drag-and-drop deployment.
-3. Copy the new index.html from this package into that folder and choose Replace.
-4. Copy hospital-construction.html into that same folder (beside index.html).
-5. Copy the images and documents folders into that same folder.
-6. Drag the complete updated website folder to the Netlify manual deploy area.
-7. Test the homepage and click the Hospital Construction card.
+## Project Overview
+A self-directed project management simulation for a proposed 100-bed general hospital in Islamabad, Pakistan.
 
-IMPORTANT:
-- Do not upload only index.html. Upload the complete website folder.
-- If your current site folder contains any other files or assets, keep them.
-- The documents links are placeholders until you add files with the matching names.
-- The cost discussion is intentionally cautious because the ProjectLibre summary cost roll-up was inconsistent.
-- This is a ProjectLibre simulation; do not describe it as an MS Project or Primavera P6 file.
+The project demonstrates planning, scheduling, resource allocation, cost estimating, risk management and progress monitoring using ProjectLibre Desktop 1.9.8.
+
+## Project Components
+- Work Breakdown Structure (11 major phases)
+- Activity list and predecessor relationships
+- Gantt chart and critical path
+- Project milestones
+- Resource planning and allocation
+- Illustrative cost estimates in PKR
+- Risk management plan
+- Progress monitoring
+- Project report and supporting screenshots
+
+## Software
+- ProjectLibre Desktop 1.9.8
+
+## Important Note
+This is an educational portfolio simulation, not an actual hospital construction project. Schedule and cost figures are illustrative and have not been validated as a construction programme or approved project budget.
+
+## Author
+M. Shabih ul Abbas
